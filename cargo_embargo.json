@@ -1,0 +1,11 @@
+{
+  "features": [],
+  "min_sdk_version": "29",
+  "package": {
+    "ext4-view": {
+      "license_text": ["LICENSE-APACHE"]
+    }
+  },
+  "run_cargo": false,
+  "workspace_excludes": ["xtask", "uefibench"]
+}
